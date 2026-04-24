@@ -1,0 +1,66 @@
+/* MyOrder.css */
+
+.myorder-container {
+    display: grid;
+    margin-top: 100px;
+    grid-template-columns: 150px 1fr;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.myorder-container:hover {
+    transform: scale(1.03);
+}
+
+.order-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.order-details {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    align-items: center;
+}
+
+.order-name {
+    font-size: 1.5em;
+    margin: 0;
+    color: #333;
+}
+
+.order-price,
+.order-quantity {
+    margin: 8px 0;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .myorder-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 10px;
+    }
+
+    .order-image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    .order-name {
+        font-size: 1.3em;
+    }
+
+    .order-price,
+    .order-quantity {
+        font-size: 1em;
+    }
+}

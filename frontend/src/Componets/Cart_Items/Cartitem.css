@@ -1,0 +1,178 @@
+.Cartitem{
+    margin: 100px 170px;
+}
+.Cartitem hr{
+    height: 3px;
+    background: #e2e2e2;
+    border: 0;
+    width: 115%;
+}
+.cartItem-formate-main{
+    display: grid;
+    grid-template-columns: 1fr 3fr 2fr 2fr 2fr 2fr 2fr;
+    align-items: center;
+    gap: 50px;
+    padding: 20px 0px;
+    color: #454545;
+    font-size: 18px;
+    font-weight: 600;
+}
+.AA{
+    display: grid;
+    grid-template-columns: 1fr 3fr 2fr 2fr 2fr 2fr 2fr;
+    align-items: center;
+    gap:65px;
+}
+.cartitems-formate{
+    font-size: 13px;
+    font-weight: 400;
+}
+.carticon-product-icon{
+    height: 62px;
+}
+.cartitems-remove-icon{
+    font-size: 20px;
+    padding-left: 10px;
+    cursor: pointer;
+}
+.cartitem-Quantity{
+    width: 45px;
+    height: 40px;
+    border: 2px solid #ebebeb;
+    background: #fff;
+}
+.cartitem-down{
+    display: flex;
+    margin: 50px 0px;
+}
+.cartitems-total{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-right: 200px;
+    gap: 30px;
+}
+.cartitems-total-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0px;
+}
+.cartitems-total button{
+    width: 200px;
+    height: 50px;
+    outline: none;
+    border: none;
+    background: #FF4141;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.cartitems-total button:hover{
+    border: 1px solid #660000;
+    background: #FF4141;
+}
+.cartitem-promocode{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+.cartitem-promocode p{
+    color: #555;
+}
+.cartitem-promobox{
+    width: 331px;
+    margin-top: 15px;
+    padding-left: 20px;
+    height: 58px;
+    background: #eaeaea;
+    box-shadow: 10px 10px 10px #b3a8a8;
+}
+.cartitem-promobox input{
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 210px;
+    height: 50px;
+}
+.cartitem-promobox button{
+    width: 117px;
+    height: 58px;
+    font-size: 18px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+}
+.cartitem-promobox button::before{
+    content: "";
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg,transparent,#797b7b,transparent);
+    transform: translateX(-100%);
+    transition: 0.6s;
+    position: absolute;
+}
+.cartitem-promobox button:hover{
+    background: transparent;
+    box-shadow: 0 0 20px 5px #4e4f4f;
+    color: black;
+}
+.cartitem-promobox button:hover::before{
+    transform: translateX(100%);
+}
+
+@media (max-width:900px){
+    .Cartitem {
+        margin: 100px 100px;
+    }
+    .cartitem-down{
+        flex-direction: column;
+    }
+    .cartitems-total{
+        margin: 0px;
+    }
+    .cartitems-total button {
+        margin-bottom: 30px;
+    }
+}
+@media (max-width:800px){
+    .Cartitem{
+        margin-left: 50px;
+    }
+}
+
+/* Cartitem.css */
+
+/* ...existing styles... */
+
+/* Payment Panel Styles */
+.payment-panel-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.payment-panel-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.payment-panel-buttons button:first-child {
+    background-color: #4caf50; /* Green for Pay button */
+    color: white;
+}
+
+.payment-panel-buttons button:last-child {
+    background-color: #f44336; /* Red for Close button */
+    color: white;
+}

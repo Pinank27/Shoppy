@@ -1,0 +1,58 @@
+.company-details {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-top: 100px;
+  }
+  
+  .company-details h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .company-details p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+  
+  .company-details a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .company-details a:hover {
+    text-decoration: underline;
+  }
+  
+  @media (max-width: 768px) {
+    .company-details {
+      padding: 15px;
+    }
+  
+    .company-details h1 {
+      font-size: 20px;
+    }
+  
+    .company-details p {
+      font-size: 16px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .company-details {
+      padding: 10px;
+    }
+  
+    .company-details h1 {
+      font-size: 18px;
+    }
+  
+    .company-details p {
+      font-size: 14px;
+    }
+  }
+  

@@ -1,0 +1,22 @@
+.dashboard-main-content h2 {
+    margin-top: 40px;
+  }
+.dashboard-main-content{
+    width: 114%;
+}
+  .dashboard-main-content .content {
+    margin-top: 20px;
+    /* background: white; */
+    background: rgb(247, 222, 246);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Adjust padding on smaller screens */
+  @media (max-width: 800px) {
+    .dashboard-main-content .content {
+      padding: 10px;
+    }
+  }
+  

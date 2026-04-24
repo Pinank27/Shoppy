@@ -1,0 +1,121 @@
+/* .loginsignup{
+    width: 100%;
+    height: 550px;
+    background: #fce3fe;
+    margin-top: 68px;
+    align-items: center;
+}
+.loginsignup-container{
+    width: 300px;
+    height: 330px;
+    background: white;
+    margin:auto;
+    padding: 40px 60px;        
+}
+.loginsignup-container h1{
+    margin: 20px 0px;
+}
+.login-signup-fildes{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    margin-top: 30px;    
+} */
+ .container{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 100px;
+    height: 100%;
+    /* background: linear-gradient(120deg,transparent,#eccde6,transparent); */
+ }
+.main{
+    margin-top: 80px;
+    width: 350px;
+    height: 450px;
+    overflow: hidden;
+    background: rgb(248, 223, 246);
+    border-radius: 10px;
+    box-shadow: 5px 20px 50px black;
+}
+#chk{
+    display: none;
+
+}
+.signup{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+label{
+    color: #424141;
+    font-size: 2.3em;
+    justify-content: center;
+    margin: 60px;
+    display: flex;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+    text-shadow:  10px 1px 20px rgb(244, 111, 235);
+
+}
+.loginsignup-input{
+    width: 60%;
+    height: 20px;
+    background: #faf8fa;
+    justify-content: center;
+    display: flex;
+    margin: 20px auto;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+.loginsignup{ /*For Login and sign button*/
+    width: 70px;
+    height: 40px;
+    margin: 10px auto;
+    justify-content: center;
+    align-items: center;
+    display: block;
+    color: #fff;
+    background: #ec96de;
+    font-weight: bold;
+    margin-top: 20px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: 0.2s ease-in;
+    cursor: pointer;
+}
+.button:hover{
+    background: #b18cab;
+}
+.login{
+    height: 460px;
+    background: #f4d0f3;
+    border-radius: 60%/10%;
+    transform:translateY(-180px);
+    transition: 0.8s ease-in-out;
+}
+.login label{
+    color: #0e0d0e;
+    transform: scale(0.6);
+    text-shadow:  10px 1px 20px rgb(244, 111, 235);
+}
+#chk:checked ~ .login{
+    transform: translateY(-500px);
+}
+#chk:checked ~ .login label{
+    transform: scale(1);
+}
+#chk:checked ~ .signup label{
+    transform: scale(0.6);
+}
+@media (max-width:400px){
+    .container{
+        padding-top: 16px;
+        width: 297px;
+        padding-left: 52px;
+    }
+}

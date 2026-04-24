@@ -1,0 +1,44 @@
+.office-details {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-top: 100px;
+  }
+  
+  .office-details h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .office-details p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .office-details a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .office-details a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive styling */
+  @media (max-width: 600px) {
+    .office-details {
+      padding: 15px;
+    }
+  
+    .office-details h1 {
+      font-size: 1.5rem;
+    }
+  
+    .office-details p {
+      font-size: 0.9rem;
+    }
+  }
+  
